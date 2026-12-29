@@ -249,10 +249,69 @@ header a:hover {
   visibility: hidden;
 }
 #home h1 {
-  font-size: clamp(44px, min(12.2vw, 23vh), 240px);
+  font-size: clamp(44px, min(15.6vw, 23vh), 300px);
   font-weight: 600;
   line-height: 0.94;
   letter-spacing: -0.05em;
+}
+/* the letters are a window: paper hides the canvas behind them, ink lets it through (lib/home/name.js) */
+#home h1 {
+  align-self: flex-start;
+  position: relative;
+  isolation: isolate;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#home h1 canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#home h1 .ink {
+  display: block;
+  position: relative;
+  background: var(--paper);
+  mix-blend-mode: lighten;
+}
+#home .sides {
+  position: absolute;
+  left: var(--x, 0);
+  top: -30px;
+  bottom: 0;
+  width: 2px;
+  background: var(--blue);
+  opacity: 0;
+  pointer-events: none;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+#home .sides::before,
+#home .sides::after {
+  content: "AI";
+  position: absolute;
+  top: 0;
+  left: 12px;
+  color: var(--blue);
+}
+#home .sides::before {
+  content: "Machines";
+  left: auto;
+  right: 12px;
+  color: var(--ink);
+}
+@media (max-height: 700px) {
+  #home .sides {
+    top: 0;
+  }
+  #home .sides::before,
+  #home .sides::after {
+    display: none;
+  }
 }
 #home .role {
   font-size: clamp(22px, 2.7vw, 46px);

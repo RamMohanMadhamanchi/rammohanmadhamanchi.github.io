@@ -127,12 +127,16 @@ export function Opening() {
         </a>
         <div id="home" tabIndex="-1">
           <h1>
-            <span className="ln">
-              <i>Ram Mohan</i>
-            </span>{" "}
-            <span className="ln">
-              <i>Madhamanchi</i>
+            <canvas aria-hidden="true"></canvas>
+            <span className="ink">
+              <span className="ln">
+                <i>Ram Mohan</i>
+              </span>{" "}
+              <span className="ln">
+                <i>Madhamanchi</i>
+              </span>
             </span>
+            <span className="sides" aria-hidden="true"></span>
           </h1>
           <p className="role">Senior Software Engineer, Data and&nbsp;AI</p>
           <p className="role two">
