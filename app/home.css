@@ -244,12 +244,13 @@ header a:hover {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 90px var(--pad) calc(60px + var(--bar));
+  /* the top leaves room for the labels above his name, clear of the menu */
+  padding: 112px var(--pad) calc(30px + var(--bar));
   opacity: 0;
   visibility: hidden;
 }
 #home h1 {
-  font-size: clamp(44px, min(15.6vw, 23vh), 300px);
+  font-size: clamp(44px, min(15.6vw, 21.5vh), 300px);
   font-weight: 600;
   line-height: 0.94;
   letter-spacing: -0.05em;
@@ -304,7 +305,10 @@ header a:hover {
   right: 12px;
   color: var(--ink);
 }
-@media (max-height: 700px) {
+@media (max-height: 760px) {
+  #home {
+    padding-top: 80px;
+  }
   #home .sides {
     top: 0;
   }
@@ -1944,6 +1948,26 @@ header.film {
 }
 #data .facts {
   padding-bottom: clamp(40px, 7vh, 80px);
+}
+/* a phone held sideways */
+@media (max-height: 480px) and (min-aspect-ratio: 1/1) {
+  #home {
+    padding-top: 64px;
+    padding-bottom: calc(10px + var(--bar));
+  }
+  #home h1 {
+    font-size: 50px;
+  }
+  #home .role {
+    margin-top: 12px;
+  }
+  #home .lede {
+    margin-top: 10px;
+    max-width: 44em;
+  }
+  #home .act {
+    margin-top: 14px;
+  }
 }
 /* moving between here and a case study */
 @media (prefers-reduced-motion: no-preference) {
