@@ -11,7 +11,7 @@ npm run build   # static export to ./out
 
 **Home page:** the words are in `components/home/`, one file per group of sections. His name, title, links and search description are in `content/site.js`. If you change the name, title or intro in `Opening.js`, change both copies: one sits on the laptop screen, the other on the page.
 
-**Case studies** (`/projects/[slug]/`) are built from `content/projects.js` and linked from the project list. A value wrapped in `[square brackets]` still needs an answer from Ram, and the page leaves it out until you replace it.
+**Case studies** (`/projects/[slug]/`) are built from `content/projects.js` and linked from the matching scene on the home page. A value wrapped in `[square brackets]` still needs an answer from Ram, and the page leaves it out until you replace it.
 
 | File | What it holds |
 | --- | --- |
@@ -23,7 +23,7 @@ Only add results and metrics you can stand behind.
 
 ## Case-study pictures
 
-Each project's `image` is a 3:2 WebP in `public/img/projects/large/` (up to 1800 px wide), with a 900 x 600 copy in `public/img/projects/` for the list on the home page. `tone` sets the page colour behind it. Only use material cleared for public sharing, since client work may be confidential.
+Each project's `image` is a 3:2 WebP in `public/img/projects/large/` (up to 1800 px wide). `tone` sets the page colour behind it. Only use material cleared for public sharing, since client work may be confidential.
 
 ## Structure
 

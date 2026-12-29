@@ -1,5 +1,5 @@
 /**
- * CASE STUDIES, one page each at /projects/[slug]/. Linked from the home page's project list.
+ * CASE STUDIES, one page each at /projects/[slug]/. Linked from the matching scene on the home page.
  * Source of truth: Ram's two résumés (consolidated).
  *
  *   contributions   what Ram did (from the résumés)

@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */
 export function Summary() {
   return (
     <section data-b="#edf1f4" id="now" className="paper pad" data-c="#11161b">
@@ -188,6 +189,9 @@ export function Saved() {
           <p>better accuracy, through monitoring</p>
         </div>
       </div>
+      <p className="read">
+        <a href="/projects/autonomous-sql-generation/">More on Autonomous SQL Generation</a>
+      </p>
     </section>
   );
 }
@@ -235,6 +239,9 @@ export function Ask() {
           <p>less time spent developing queries</p>
         </div>
       </div>
+      <p className="read">
+        <a href="/projects/driver-query-generation/">More on Driver Query Generation</a>
+      </p>
     </section>
   );
 }
@@ -272,6 +279,9 @@ export function Records() {
           <p>better processing efficiency</p>
         </div>
       </div>
+      <p className="read">
+        <a href="/projects/healthcare-etl/">More on Healthcare Data Pipelines</a>
+      </p>
     </section>
   );
 }

@@ -5,7 +5,7 @@ export function TopBar() {
         Ram Mohan Madhamanchi
       </a>
       <nav aria-label="Main">
-        <a href="#projects">Projects</a>
+        <a href="#agents">Projects</a>
         <a href="#path">Path</a>
         <a href="#contact">Contact</a>
       </nav>

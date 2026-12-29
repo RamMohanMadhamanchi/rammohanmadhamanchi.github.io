@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */
 /* eslint-disable @next/next/no-img-element -- static export, images are already sized */
 export function Cricket() {
   return (
@@ -145,6 +146,9 @@ export function Machines() {
             </button>
             <p role="status">Engine locked</p>
           </div>
+          <p className="read">
+            <a href="/projects/hel-mate/">More on Hel-Mate</a>
+          </p>
         </div>
         <div id="collision">
           <h3>Vehicles that warn each other</h3>
@@ -162,6 +166,9 @@ export function Machines() {
             </label>
             <p role="status">Safe distance</p>
           </div>
+          <p className="read">
+            <a href="/projects/collision-prediction/">More on Collision Prediction</a>
+          </p>
         </div>
       </div>
       <div className="tools">

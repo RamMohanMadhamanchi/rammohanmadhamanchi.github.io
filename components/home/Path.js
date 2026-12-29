@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */
 export function Hiroshima() {
   return (
     <section id="onsite" className="dark" data-c="#fff">
@@ -9,6 +10,9 @@ export function Hiroshima() {
           <p className="body">
             As a product design engineer at L&T Technology Services, I worked on an excavator prototype at the
             client’s location in Japan, and used test data to improve it.
+          </p>
+          <p className="read">
+            <a href="/projects/excavator-prototype-engineering/">More on the Excavator Prototype</a>
           </p>
         </div>
       </div>
