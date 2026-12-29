@@ -1,6 +1,6 @@
-# Engineered to Evolve
+# Ram Mohan Madhamanchi
 
-Portfolio site — *from physical systems to intelligent systems*. Next.js (App Router, JavaScript), Tailwind CSS v4, Motion, and hand-built SVG. Exported as a static site for GitHub Pages.
+Portfolio site. The home page opens with a scroll-driven film of a steel hinge that turns out to be part of a laptop, then covers his work in data and AI and his path from mechanical engineering. Next.js (App Router, JavaScript), exported as a static site for GitHub Pages.
 
 ```bash
 npm run dev     # http://localhost:3000
@@ -9,16 +9,15 @@ npm run build   # static export to ./out
 
 ## Editing content
 
-All personal content lives in `content/`. Any value wrapped in `[square brackets]` is a **placeholder**: it renders in a dashed "unfilled" style and is never linked. Replace it and it renders normally.
+**Home page:** the words are in `components/home/`, one file per group of sections. His name, title, links and search description are in `content/site.js`. If you change the name, title or intro in `Opening.js`, change both copies: one sits on the laptop screen, the other on the page.
+
+**Case studies** (`/projects/[slug]/`) are built from `content/projects.js`. Any value wrapped in `[square brackets]` is a **placeholder**: it renders in a dashed "unfilled" style and is never linked. Replace it and it renders normally.
 
 | File | What it holds |
 | --- | --- |
-| `content/site.js` | Name, role, intro, email, links, navigation |
-| `content/identity.js` | The three career phases (physical → data → intelligent systems) |
-| `content/projects.js` | Case studies (`/projects/[slug]/`): contributions, how it works, documented results with sources, system diagrams |
-| `content/capabilities.js` | Evidence map: each technology × where it was documented as used |
-| `content/timeline.js` | Education, roles, milestones (`phase` drives the visual) |
-| `content/beyond.js` | Portrait, interests, personal projects, philosophy, contact statement |
+| `content/site.js` | Name, title, description, links, case-study navigation |
+| `content/projects.js` | Case studies: contributions, how it works, documented results with sources, system diagrams |
+| `content/identity.js`, `capabilities.js`, `timeline.js`, `beyond.js`, `reference.js` | Résumé facts from the previous home page, kept for reference and not shown |
 
 Only add results and metrics you can stand behind.
 
@@ -33,30 +32,29 @@ The mechanical case study (`excavator-prototype-engineering` in `content/project
 
 Once `media.primary.src` is set, that render automatically replaces the line illustration on the project card and at the top of the case study.
 
-**3D viewer.** The rotatable exploded assembly is currently a demonstration model drawn in SVG. When a `.glb` export of one of Ram's models is available, set `media.model` and add a React Three Fiber viewer (`three`, `@react-three/fiber`, `@react-three/drei`). Those packages are deliberately not installed until a real model justifies them. The hero's first act can then trace a line export of the same part.
+**3D viewer.** The rotatable exploded assembly is currently a demonstration model drawn in SVG. When a `.glb` export of one of Ram's models is available, set `media.model` and add a React Three Fiber viewer (`three`, `@react-three/fiber`, `@react-three/drei`). Those packages are deliberately not installed until a real model justifies them.
 
 ## Structure
 
 ```
-app/                 routes, metadata, sitemap/robots, /og.png
-components/
-  system/            design-system primitives (Text, SectionHeading, ActionLink, Reveal)
-  layout/            Header, Footer
-  hero/              intro sequence (HeroVisual) + technical drawings
-  sections/          homepage sections
-  projects/          project illustrations
-  interactive/       ExplodedAssembly, SystemDiagram, BlueprintCompare, Workbench, Cursor
-content/             structured personal content
-lib/                 motion tokens, 3D projection math, content helpers
+app/
+  layout.js          shared by every page: font, metadata, structured data
+  page.js, home.css  the home page
+  (case)/            case studies, with their own layout and styles (case.css)
+components/home/     home page sections
+components/          case-study components
+lib/home/            film.js (opening and closing film), sections.js (everything between), film.json (frame data)
+public/film/         film frames, packed
+film-source/         Blender scripts behind the film
 ```
 
-Design tokens (color, type, spacing, motion) are defined in `app/globals.css` under `@theme`; JS motion curves mirror them in `lib/motion.js`.
+The home page and the case studies have separate stylesheets, so links between them are plain `<a>` tags that load the page in full.
 
 ## Motion and accessibility
 
-- The hero intro plays once per session, only on a direct visit to `/`. It can be skipped with the button or <kbd>Esc</kbd>, and never plays under `prefers-reduced-motion`.
-- Every interactive diagram works by keyboard and touch, with visible controls for each pointer gesture.
-- The context cursor only appears for fine pointers with motion allowed, and never replaces the native cursor.
+- The film follows the scroll position. "Skip intro" jumps to his name.
+- With `prefers-reduced-motion`, the page shows still pictures. Without JavaScript, every section is plain text in order.
+- `components/home/Motion.js` starts the scripts after React has hydrated. The home page markup never re-renders, so those scripts own the DOM.
 
 ## Deploying
 

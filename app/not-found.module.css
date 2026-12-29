@@ -1,0 +1,32 @@
+.page {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 0 clamp(20px, 4.4vw, 72px);
+  background: #edf1f4;
+  color: #11161b;
+  font: 400 18px/1.5 var(--font-hanken), system-ui, sans-serif;
+}
+.page h1 {
+  margin: 0;
+  font-size: clamp(38px, 6vw, 92px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.page p {
+  margin: 0;
+  color: #4b5660;
+}
+.page a {
+  padding: 13px 24px;
+  border-radius: 99px;
+  background: #11161b;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}

@@ -72,7 +72,7 @@ export const timeline = [
     kind: "role",
     // Confirm the start date before publishing.
     period: "[Start date] – Present",
-    title: "Senior Software Engineer III (Data Engineering & AI)",
+    title: "Senior Software Engineer, Data and AI",
     org: "Carelon Global Solutions",
     body: "AI and data engineering.",
     points: [

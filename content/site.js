@@ -18,7 +18,7 @@ export const site = {
   role: "Data Engineering & AI",
 
   // Confirmed designation (latest résumé).
-  currentTitle: "Senior Software Engineer III (Data Engineering & AI)",
+  currentTitle: "Senior Software Engineer, Data and AI",
   currentOrg: "Carelon Global Solutions",
 
   location: "Hyderabad, Telangana, India",
@@ -33,7 +33,7 @@ export const site = {
 
   url: "https://rammohanmadhamanchi.github.io",
   description:
-    "Ram Mohan Madhamanchi — Senior Software Engineer III (Data Engineering & AI) at Carelon Global Solutions, Hyderabad. A mechanical engineer turned data and AI engineer: case studies in multi-agent SQL generation, healthcare ETL and mechanical prototype engineering.",
+    "Ram Mohan Madhamanchi is a Senior Software Engineer in data and AI at Carelon Global Solutions, Hyderabad. He builds AI agents that turn client documents into checked SQL, and is pushing towards Forward Deployed Engineer.",
 
   // Personal Gmail address from the older résumé (not the Carelon address).
   email: "[personal Gmail address from the older résumé]",
@@ -53,11 +53,9 @@ export const education = {
   grade: "GPA 8.55 / 10",
 };
 
+// Sections of the home page, linked from the case studies.
 export const navigation = [
-  { id: "identity", label: "Identity", index: "01" },
-  { id: "work", label: "Work", index: "02" },
-  { id: "capabilities", label: "Capabilities", index: "03" },
-  { id: "timeline", label: "Timeline", index: "04" },
-  { id: "beyond", label: "Beyond", index: "05" },
-  { id: "contact", label: "Contact", index: "06" },
+  { id: "agents", label: "Work", index: "01" },
+  { id: "path", label: "Path", index: "02" },
+  { id: "contact", label: "Contact", index: "03" },
 ];

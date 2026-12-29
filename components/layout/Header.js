@@ -1,35 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { navigation, site } from "@/content/site";
 import { cx } from "@/lib/content";
 
 export function Header() {
-  const pathname = usePathname();
-  const onHome = pathname === "/";
-  const [active, setActive] = useState(null);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-
-  // Track which section is in view to mark the current nav item.
-  useEffect(() => {
-    if (!onHome) return undefined;
-    const sections = navigation
-      .map((item) => document.getElementById(item.id))
-      .filter(Boolean);
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) setActive(entry.target.id);
-        });
-      },
-      { rootMargin: "-45% 0px -50% 0px" },
-    );
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
-  }, [onHome]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -45,25 +22,23 @@ export function Header() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = navigation.find((item) => item.id === active);
-  const href = (id) => (onHome ? `#${id}` : `/#${id}`);
+  const href = (id) => `/#${id}`;
 
   return (
     <header
-      data-intro-hide=""
-      style={{ "--intro-delay": "600ms" }}
       className={cx(
         "fixed inset-x-0 top-0 z-50 transition-colors duration-300",
         scrolled || open ? "border-b border-line bg-ink/92 backdrop-blur-sm" : "border-b border-transparent",
       )}
     >
       <div className="container-x flex h-[var(--header-h)] items-center justify-between gap-6">
-        <Link href="/" className="group flex items-center gap-3" aria-label={`${site.name} — home`}>
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */}
+        <a href="/" className="group flex items-center gap-3" aria-label={`${site.name} — home`}>
           <Monogram />
           <span className="label hidden text-steel-300 transition-colors group-hover:text-paper sm:inline">
             {site.name}
           </span>
-        </Link>
+        </a>
 
         <nav aria-label="Primary" className="hidden lg:block">
           <ul className="flex items-center gap-1">
@@ -71,13 +46,9 @@ export function Header() {
               <li key={item.id}>
                 <a
                   href={href(item.id)}
-                  aria-current={active === item.id ? "location" : undefined}
-                  className={cx(
-                    "label flex items-center gap-2 px-3 py-2 transition-colors",
-                    active === item.id ? "text-paper" : "text-steel-400 hover:text-paper",
-                  )}
+                  className="label flex items-center gap-2 px-3 py-2 text-steel-400 transition-colors hover:text-paper"
                 >
-                  <span className={active === item.id ? "text-signal" : "text-steel-500"}>
+                  <span className="text-steel-500">
                     {item.index}
                   </span>
                   {item.label}
@@ -88,11 +59,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-4 lg:hidden">
-          {current ? (
-            <span className="label text-steel-400" aria-hidden="true">
-              <span className="text-signal">{current.index}</span> / {current.label}
-            </span>
-          ) : null}
           <button
             type="button"
             aria-expanded={open}
