@@ -1,24 +1,16 @@
 /**
- * PROJECTS & CASE STUDIES
- * ------------------------------------------------------------------
- * Source of truth: Ram's two résumés (consolidated). Each entry renders
- * a showcase on the home page and a case study at /projects/[slug]/.
+ * CASE STUDIES, one page each at /projects/[slug]/. Linked from the home page's project list.
+ * Source of truth: Ram's two résumés (consolidated).
  *
- * Keep these kinds of content apart — the UI labels them differently:
- *   contributions — what Ram did (from the résumés)
- *   howItWorks    — descriptive explanation of the system (not a claim)
- *   results       — documented results only, each with where it was reported
+ *   contributions   what Ram did (from the résumés)
+ *   howItWorks      how the system works, not a claim about results
+ *   results         documented results only, each with where it was reported
+ *   image           /public/img/projects/large/<image>.webp
+ *   tone            "dark" | "blue" | "light", the page colour behind the image
+ *   live            the matching scene on the home page
  *
- * era      "intelligent" | "data" | "physical" — drives grouping and visuals
- * tier     "principal" (large showcase) | "supporting" | "foundation"
- * figure   illustration kind, see components/projects/ProjectFigure.js
- * exhibits interactive pieces for the case study: "system" renders the
- *          `system` diagram below; "exploded" and "blueprint" are the
- *          mechanical demonstrations.
- * confirm  open questions to resolve before publishing
- *
- * System diagrams are simplified views built only from documented
- * components. Node coordinates are in a 960-unit-wide canvas.
+ * A value in [square brackets] still needs an answer from Ram. The page leaves it out.
+ * Not shown at the moment: index, era, tier, subtitle, figure, exhibits, system, media, confirm.
  */
 
 export const projects = [
@@ -28,7 +20,10 @@ export const projects = [
     index: "01",
     era: "intelligent",
     tier: "principal",
-    title: "Autonomous SQL Generation Pipeline",
+    title: "Autonomous SQL Generation",
+    image: "sql",
+    tone: "dark",
+    live: { id: "agents", label: "Watch the agents work" },
     subtitle: "Multi-agent orchestration for client data delivery",
     org: "Carelon Global Solutions",
     period: "[Dates]",
@@ -98,7 +93,10 @@ export const projects = [
     index: "02",
     era: "intelligent",
     tier: "principal",
-    title: "Intelligent Driver Query Generation",
+    title: "Driver Query Generation",
+    image: "ask",
+    tone: "blue",
+    live: { id: "ask", label: "Ask it a question" },
     subtitle: "Natural-language requirements to SQL with Snowflake Cortex",
     org: "Carelon Global Solutions",
     period: "[Dates]",
@@ -153,7 +151,10 @@ export const projects = [
     index: "03",
     era: "data",
     tier: "principal",
-    title: "Healthcare ETL & Data Orchestration",
+    title: "Healthcare Data Pipelines",
+    image: "data",
+    tone: "dark",
+    live: { id: "data", label: "See the records flow" },
     subtitle: "On-premises EHR data to AWS, in production",
     org: "Carelon Global Solutions",
     period: "[Dates]",
@@ -209,7 +210,10 @@ export const projects = [
     index: "04",
     era: "physical",
     tier: "principal",
-    title: "Mechanical Design & Prototype Engineering",
+    title: "Excavator Prototype",
+    image: "excavator",
+    tone: "dark",
+    live: { id: "onsite", label: "See the machine move" },
     subtitle: "Excavator prototype, client location in Hiroshima, Japan",
     org: "L&T Technology Services",
     period: "Aug 2018 – Sep 2021",
@@ -269,6 +273,9 @@ export const projects = [
     era: "physical",
     tier: "foundation",
     title: "Hel-Mate",
+    image: "helmet",
+    tone: "light",
+    live: { id: "hel-mate", label: "Try the helmet check" },
     subtitle: "Helmet detection that controls ignition",
     org: "[Context — e.g. academic or personal project]",
     period: "[Year]",
@@ -312,7 +319,10 @@ export const projects = [
     index: "06",
     era: "physical",
     tier: "foundation",
-    title: "Traffic Collision Prediction & Assistance",
+    title: "Collision Prediction",
+    image: "gap",
+    tone: "light",
+    live: { id: "collision", label: "Try the warning" },
     subtitle: "Vehicle-to-vehicle communication over DSRC",
     org: "Texas Instruments competition",
     period: "[Year]",

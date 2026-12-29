@@ -1965,3 +1965,10 @@ header.film {
     gap: 14px;
   }
 }
+
+/* moving between here and a case study */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
