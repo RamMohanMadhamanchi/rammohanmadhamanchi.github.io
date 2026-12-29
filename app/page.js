@@ -3,6 +3,7 @@ import { Motion } from "@/components/home/Motion";
 import { noscriptCss } from "@/components/home/noscript";
 import { Opening, TopBar } from "@/components/home/Opening";
 import { Agents, Ask, Client, Records, Saved, Summary } from "@/components/home/Work";
+import { ProjectList } from "@/components/home/ProjectList";
 import { Hiroshima, Path } from "@/components/home/Path";
 import { Cricket, Machines, WithPavan } from "@/components/home/Projects";
 import { Contact } from "@/components/home/Contact";
@@ -23,6 +24,7 @@ export default function Home() {
       <main>
         <Opening />
         <Summary />
+        <ProjectList />
         <Agents />
         <Saved />
         <Ask />

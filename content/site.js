@@ -55,7 +55,7 @@ export const education = {
 
 // Sections of the home page, linked from the case studies.
 export const navigation = [
-  { id: "agents", label: "Work", index: "01" },
+  { id: "projects", label: "Projects", index: "01" },
   { id: "path", label: "Path", index: "02" },
   { id: "contact", label: "Contact", index: "03" },
 ];

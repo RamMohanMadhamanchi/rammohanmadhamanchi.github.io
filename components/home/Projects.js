@@ -77,7 +77,7 @@ export function WithPavan() {
         </a>
       </h2>
       <div className="two">
-        <article>
+        <article id="playgarage">
           <div className="win" data-pan="">
             <img
               src="/img/garage.webp"
@@ -104,7 +104,7 @@ export function WithPavan() {
             <a href="https://playgarage.in/">Play it</a>
           </p>
         </article>
-        <article>
+        <article id="release-board">
           <div className="win" data-pan="">
             <img
               src="/img/board.webp"
@@ -133,7 +133,7 @@ export function Machines() {
     <section data-b="#edf1f4" id="more" className="paper pad" data-c="#11161b">
       <h2>Software that works with machines</h2>
       <div className="two">
-        <div>
+        <div id="hel-mate">
           <h3>A helmet check before the engine starts</h3>
           <p className="body">
             Hel-Mate uses a camera, Python and OpenCV to see whether the rider is wearing a helmet, and
@@ -146,7 +146,7 @@ export function Machines() {
             <p role="status">Engine locked</p>
           </div>
         </div>
-        <div>
+        <div id="collision">
           <h3>Vehicles that warn each other</h3>
           <p className="body">
             I led a team in a Texas Instruments competition. Our system used short-range radio between

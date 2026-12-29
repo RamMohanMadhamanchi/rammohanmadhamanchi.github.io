@@ -86,7 +86,7 @@ export default async function CaseStudy({ params }) {
       <header className="container-x pb-12 pt-12 md:pt-20">
         <nav aria-label="Breadcrumb" className="label flex flex-wrap items-center gap-2 text-steel-500">
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */}
-          <a href="/#agents" className="text-steel-300 hover:text-signal">
+          <a href="/#projects" className="text-steel-300 hover:text-signal">
             ← Selected work
           </a>
           <span aria-hidden="true">/</span>

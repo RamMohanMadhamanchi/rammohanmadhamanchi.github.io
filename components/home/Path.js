@@ -33,8 +33,9 @@ export function Path() {
             <p className="when">2018 to 2021</p>
             <h3>Product design</h3>
             <p className="body">
-              Three years at L&T Technology Services. In the last year I also finished a full-stack bootcamp
-              at The 10x Academy with 96.6%.
+              Three years at L&T Technology Services, where I also built employee dashboards and worked on
+              image detection. In the last year I finished a full-stack bootcamp at The 10x Academy with
+              96.6%.
             </p>
           </li>
           <li>
