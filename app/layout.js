@@ -44,6 +44,7 @@ const personJsonLd = {
   alumniOf: { "@type": "CollegeOrUniversity", name: education.institution },
   knowsAbout: ["Data engineering", "AI", "Multi-agent orchestration", "ETL", "Mechanical engineering"],
   url: site.url,
+  image: `${site.url}/img/ram.webp`,
   sameAs: site.links.map((l) => l.href).filter((href) => href.startsWith("http")),
 };
 

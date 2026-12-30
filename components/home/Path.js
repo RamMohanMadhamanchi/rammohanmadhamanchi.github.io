@@ -31,7 +31,10 @@ export function Path() {
           <li className="on">
             <p className="when">2014 to 2018</p>
             <h3>Mechanical engineering</h3>
-            <p className="body">B.Tech at IIITDM Kancheepuram, with a GPA of 8.55 out of 10.</p>
+            <p className="body">
+              B.Tech at IIITDM Kancheepuram, with a GPA of 8.55 out of 10. Along the way,
+              projects at Bharat Dynamics and DRDL.
+            </p>
           </li>
           <li>
             <p className="when">2018 to 2021</p>

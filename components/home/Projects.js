@@ -171,6 +171,45 @@ export function Machines() {
           </p>
         </div>
       </div>
+      <h2 className="then">Before the software, missile hardware</h2>
+      <div className="two">
+        <div id="machining">
+          <img
+            className="pic"
+            src="/img/projects/large/machining.webp"
+            width={1800}
+            height={1200}
+            loading="lazy"
+            alt="Illustration of a cutting tool following its path around a part"
+          />
+          <h3>From a drawing to a machined part</h3>
+          <p className="body">
+            At Bharat Dynamics, three of us planned the process and wrote the CNC program for a precision
+            missile component. The finished part passed inspection.
+          </p>
+          <p className="read">
+            <a href="/projects/missile-component-machining/">More on Missile Component Machining</a>
+          </p>
+        </div>
+        <div id="pressure">
+          <img
+            className="pic"
+            src="/img/projects/large/pressure.webp"
+            width={1800}
+            height={1200}
+            loading="lazy"
+            alt="Illustration of a pressure test: raised in steps, held and checked, then released"
+          />
+          <h3>Will it hold under pressure?</h3>
+          <p className="body">
+            As an intern at DRDL, I studied how missile hardware is pressure tested, and how the sensor
+            readings are checked against simulation.
+          </p>
+          <p className="read">
+            <a href="/projects/missile-pressure-testing/">More on Missile Pressure Testing</a>
+          </p>
+        </div>
+      </div>
       <div className="tools">
         <h3>AI</h3>
         <p>LangChain, LangGraph, LangSmith, Agent SDKs, Snowflake Cortex, prompt engineering</p>
@@ -178,6 +217,25 @@ export function Machines() {
         <p>SQL, Python, AWS Lambda, AWS Glue, Amazon S3</p>
         <h3>Software</h3>
         <p>React, REST APIs, Google Apps Script, OpenCV</p>
+        <h3>Mechanical</h3>
+        <p>Autodesk Inventor, Fusion 360, CNC part programming</p>
+        <h3>Certificates</h3>
+        <ul className="certs">
+          <li>
+            <a href="/img/certificate-10x.webp">
+              <img src="/img/certificate-10x.webp" width={1723} height={1249} loading="lazy" alt="" />
+              Full Stack Development
+            </a>
+            <p>The 10x Academy, 2022</p>
+          </li>
+          <li>
+            <a href="/img/certificate-autodesk.webp">
+              <img src="/img/certificate-autodesk.webp" width={1638} height={1158} loading="lazy" alt="" />
+              Fusion 360 National Design Challenge
+            </a>
+            <p>Autodesk, 2016, for taking part</p>
+          </li>
+        </ul>
       </div>
     </section>
   );

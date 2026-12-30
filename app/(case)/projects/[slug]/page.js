@@ -92,7 +92,7 @@ export default async function CaseStudy({ params }) {
               ))}
             </ul>
             <p className="with">
-              {project.slug.startsWith("exc") ? "" : "Built with "}
+              {project.with ?? "Built with "}
               {known(project.stack).join(", ")}
             </p>
           </div>

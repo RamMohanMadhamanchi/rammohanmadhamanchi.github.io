@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-html-link-for-pages -- full load, see app/(case)/layout.js */
+/* eslint-disable @next/next/no-img-element -- static export, images are already sized */
 export function Summary() {
   return (
     <section data-b="#edf1f4" id="now" className="paper pad" data-c="#11161b">
@@ -6,6 +7,7 @@ export function Summary() {
         People describe the data they need. I build AI agents that turn those words into SQL, check it, and
         get it ready to deliver.
       </p>
+      <img src="/img/ram.webp" width={900} height={1125} loading="lazy" alt="Ram Mohan Madhamanchi" />
     </section>
   );
 }

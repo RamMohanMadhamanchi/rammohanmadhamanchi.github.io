@@ -1,6 +1,6 @@
 /**
  * CASE STUDIES, one page each at /projects/[slug]/. Linked from the matching scene on the home page.
- * Source of truth: Ram's two résumés (consolidated).
+ * Source of truth: Ram's two résumés (consolidated), and his BDL and DRDL project reports.
  *
  *   contributions   what Ram did (from the résumés)
  *   howItWorks      how the system works, not a claim about results
@@ -234,6 +234,7 @@ export const projects = [
       { title: "Optimise", body: "Analysis of the test data feeds back into the prototype design." },
     ],
     results: [],
+    with: "",
     stack: ["Product design", "Prototype engineering", "Test data analysis", "[CAD platform]"],
     figure: "excavator",
     exhibits: ["media", "blueprint", "exploded"],
@@ -266,6 +267,68 @@ export const projects = [
       model: null,
     },
     confirm: ["CAD tools used", "Which models and drawings are cleared for public sharing"],
+  },
+  // The BDL and DRDL reports hold drawings, machine code and test values for defence hardware.
+  // Keep those, and what the part is for, off this site.
+  {
+    slug: "missile-component-machining",
+    era: "physical",
+    tier: "foundation",
+    title: "Missile Component Machining",
+    image: "machining",
+    tone: "dark",
+    live: { id: "machining", label: "See it on the home page" },
+    org: "Bharat Dynamics Limited",
+    period: "2016",
+    role: "Student project, team of three",
+    summary:
+      "A process and CNC part program for machining a precision missile component at Bharat Dynamics Limited.",
+    context:
+      "Small contours are hard to repeat by hand, and conventional machining needs a template for every job. Our project was to plan a CNC process that holds the quality and brings down the cost of making the part.",
+    contributions: [
+      "Worked in a team of three in the Precision Machine Shop at Bharat Dynamics.",
+      "Developed the part program for the turning and milling operations.",
+      "Modelled the component in 3D with Autodesk Inventor.",
+    ],
+    howItWorks: [
+      { title: "Study", body: "Read the component drawing, then choose the machines, tools and cutting conditions." },
+      { title: "Plan", body: "Set the order of turning, milling and inspection in a process sheet." },
+      { title: "Program", body: "Calculate the tool path and write it as code the machine can run." },
+      { title: "Inspect", body: "Measure the finished part with gauges and a coordinate measuring machine. It passed inspection." },
+    ],
+    results: [],
+    with: "Worked with ",
+    stack: ["CNC turning", "CNC milling", "G-code", "Autodesk Inventor"],
+  },
+  {
+    slug: "missile-pressure-testing",
+    era: "physical",
+    tier: "foundation",
+    title: "Missile Pressure Testing",
+    image: "pressure",
+    tone: "light",
+    live: { id: "pressure", label: "See it on the home page" },
+    org: "Defence Research and Development Laboratory",
+    period: "2017",
+    role: "Internship, team of three",
+    summary:
+      "An internship at DRDL studying how missile hardware is pressure tested and checked against simulation before it is cleared for use.",
+    context:
+      "A rocket motor casing has to hold its pressure before anyone builds on it. A proof test shows whether the real hardware behaves the way the simulation said it would.",
+    contributions: [
+      "Observed a proof pressure test on a missile’s booster assembly.",
+      "Learned how strain, displacement and acoustic sensors are fitted and read.",
+      "Wrote up the test method, and the load tests used to validate hardware, in a team of three.",
+    ],
+    howItWorks: [
+      { title: "Instrument", body: "Sensors go where the simulation predicts the most strain and movement." },
+      { title: "Check for leaks", body: "A low-pressure run clears trapped air and shows any leaks." },
+      { title: "Raise the pressure", body: "Hydraulic pressure goes up in steps, then holds while the sensors are read." },
+      { title: "Compare", body: "Readings are compared with the simulation, and the hardware is accepted or rejected." },
+    ],
+    results: [],
+    with: "Studied ",
+    stack: ["strain gauges", "displacement sensors", "acoustic emission sensors", "data acquisition"],
   },
   {
     slug: "hel-mate",
