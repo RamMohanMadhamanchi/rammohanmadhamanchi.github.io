@@ -2045,7 +2045,6 @@ header.film {
   }
   #now img {
     order: -1;
-    width: min(62vw, 380px);
   }
   #more .certs {
     border: 0;
